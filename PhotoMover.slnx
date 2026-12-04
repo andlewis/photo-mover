@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PhotoMover/PhotoMover.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PhotoMover.Tests/PhotoMover.Tests.csproj" />
+  </Folder>
+</Solution>

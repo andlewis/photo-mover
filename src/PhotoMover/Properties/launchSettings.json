@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "photo-mover": {
+      "commandName": "Project",
+      "commandLineArgs": "--source \"C:\Photos\Unsorted\" --dest \"C:\Photos\Library\" --dry-run"
+    }
+  }
+}

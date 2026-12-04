@@ -1,8 +1,0 @@
-{
-  "profiles": {
-    "photo-mover": {
-      "commandName": "Project",
-      "commandLineArgs": "--source \"D:\\OneDrive\\Geneva's Pictures\" --dest \"D:\\OneDrive\\Pictures\""
-    }
-  }
-}
